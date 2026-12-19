@@ -60,8 +60,8 @@
 	{"SPRITE" : {"name": "62","x":886,"y":904,"w":121,"h":154,"rotated": true}}
 ]},
 "meta": {
-"app": "Heroic Packer",
-"version": "0.1.7",
+"app":"Adobe Animate (Better TA Extension)",
+"version":"21.0.0.35450",
 "image": "spritemap1.png",
 "format": "RGBA8888",
 "size": {"w":2917,"h":1060},
